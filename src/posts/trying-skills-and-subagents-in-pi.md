@@ -6,6 +6,10 @@ language: English
 tags: [pi, skills, agents]
 ---
 
+I’m shifting from collecting Pi skills to keeping a small toolkit I use deliberately. I keep the skills I’m still trying out in a separate folder.
+
+I’d already been starting subagents by hand in tmux or opening a separate chat for a task. With Mario Zechner’s project, I can now launch and manage them from my main Pi session.
+
 I spent a few hours playing with Pi. I started with one question: which of my skills do I actually use? Instead of guessing, I checked my saved chats.
 
 I removed the skills I wasn’t using and made the rest manual-only. I wanted to be the one deciding when to use a skill.
@@ -13,8 +17,6 @@ I removed the skills I wasn’t using and made the rest manual-only. I wanted to
 I also tested pointing Pi at a whole skills folder. I thought I had to add the skills one by one, but `pi --skill` takes a folder too.
 
 Then I started a subagent with GPT-5.6 Sol and medium thinking. I first asked it to just say hello, then left it running so I could give it another task.
-
-I asked it to check what I learned in the last three hours. It started giving me a quiz. No, I meant: go through my chats in `~/.pi` and tell me what I actually practiced. Once I said that, it did.
 
 ## Links
 
