@@ -16,8 +16,6 @@ I removed the skills I wasn’t using and made the rest manual-only. I wanted to
 
 I also tested pointing Pi at a whole skills folder. I thought I had to add the skills one by one, but `pi --skill` takes a folder too.
 
-Then I started a subagent with GPT-5.6 Sol and medium thinking. I first asked it to just say hello, then left it running so I could give it another task.
-
 ## Links
 
 - [Mario Zechner’s write-up on Pi](https://mariozechner.at/posts/2025-11-30-pi-coding-agent/)
